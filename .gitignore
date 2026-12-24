@@ -1,0 +1,7 @@
+data/private/
+.env
+.venv/
+__pycache__/
+*.db
+models/
+.DS_store
